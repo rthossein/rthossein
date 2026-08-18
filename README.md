@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://rtengineer.name"><img alt="Website" src="https://img.shields.io/badge/rtengineer.name-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/hossein-rahbartalab-810b18323"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjUgMHoiLz48L3N2Zz4="></a>
   <a href="mailto:rahbartalab2002@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <img alt="Location" src="https://img.shields.io/badge/Istanbul,_T%C3%BCrkiye-2F6F4E?style=for-the-badge&logo=googlemaps&logoColor=white">
@@ -99,22 +98,7 @@ prefix indexes and query plans, and the occasional Docker-on-WSL debugging story
 
 ---
 
-### Activity
-
 <p align="center">
-  <a href="https://github.com/rthossein">
-    <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rthossein&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&hide_title=true&icon_color=2F6F4E&title_color=2F6F4E&text_color=6E7681&bg_color=00000000">
-  </a>
-  <a href="https://github.com/rthossein">
-    <img height="165" alt="Contribution streak" src="https://streak-stats.demolab.com?user=rthossein&hide_border=true&background=00000000&ring=2F6F4E&fire=D14836&currStreakLabel=2F6F4E&sideLabels=6E7681&dates=6E7681">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <a href="https://rtengineer.name">rtengineer.name</a>
-  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/hossein-rahbartalab-810b18323">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:rahbartalab2002@gmail.com">rahbartalab2002@gmail.com</a>
