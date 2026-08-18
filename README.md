@@ -58,17 +58,36 @@ guesswork, MCP servers and agent tooling, and vision pipelines built on PyTorch 
 
 ### Experience
 
-| Role | Company | Period |
-|:--|:--|:--|
-| Software Engineer | **Whitefox Cloud Consulting** · Australia (remote) | May 2026 – Present |
-| Chief Technology Officer | **Avina IT Solutions** | May 2026 – Present |
-| Software Engineer | **Rayka** · Custom Software Development | May 2025 – Apr 2026 |
-| Back-end Developer | **Avina IT Solutions** | Dec 2024 – Apr 2026 |
-| Software Developer | **KimiaElectronic Corporation** | Oct 2024 – Jan 2025 |
-| Back-end Developer | **Pardis Technology Park** | Jul 2023 – Feb 2025 |
+| Role | Company | Type | Period |
+|:--|:--|:--|:--|
+| Software Engineer | **Whitefox Cloud Consulting** · Australia, remote | Full-time | May 2026 – Present |
+| Chief Technology Officer | **Avina IT Solutions** · remote | Part-time | May 2026 – Present |
+| Software Engineer | **Rayka** · Custom Software Development | Full-time | May 2025 – Apr 2026 |
+| Back-end Developer | **Avina IT Solutions** · remote | Part-time | May 2025 – Apr 2026 |
+| Back-end Developer | **Avina IT Solutions** · Tehran | Full-time | Dec 2024 – Apr 2025 |
+| Software Developer | **KimiaElectronic Corporation** · Tehran, remote | Contract | Oct 2024 – Jan 2025 |
+| Back-end Developer | **Pardis Technology Park** · Pardis, remote | Full-time | Jul 2023 – Feb 2025 |
+| Mentor | **Maktab Sharif** · Tehran, remote | Part-time | Nov 2022 – Jan 2025 |
+| Back-end Developer | **MihanWebHost** · Rasht, on-site | Full-time | Nov 2022 – May 2023 |
+| Teaching Assistant | **University of Guilan** · Rasht | Part-time | Sep 2021 – Sep 2023 |
 
-Earlier: backend development at MihanWebHost, teaching assistant for Algorithms and Data
-Structures at the University of Guilan, and mentoring at Maktab Sharif.
+**Rayka** — backend services and APIs in Node.js, alongside AI work with Python, PyTorch and
+CLIP for computer vision. Cloud applications on AWS using Serverless Framework and Terraform.
+
+**Pardis Technology Park** — grew a minimal base system into a production platform, introduced
+modern workflows and tooling to the team, and kept legacy stacks running alongside new builds.
+
+**KimiaElectronic** — designed a crawler and automated pipelines that analysed websites at
+scale, turning large-scale web data into marketing and competitive intelligence.
+
+**Maktab Sharif** — mentored 30+ developers in PHP, Laravel and modern web development,
+with a curriculum covering both engineering practice and career readiness.
+
+**MihanWebHost** — WHMCS integration and customisation, CRM APIs, and the company website
+and site-builder product.
+
+**University of Guilan** — teaching assistant for programming basics, advanced programming,
+and data structures & algorithms.
 
 ---
 
